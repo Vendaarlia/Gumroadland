@@ -1,0 +1,12 @@
+body { font-family: sans-serif; padding: 20px; }
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(150px,1fr)); gap: 16px; }
+.product-card { border: 1px solid #ccc; padding: 10px; cursor: pointer; }
+.product-card img { width: 100%; border-radius: 8px; }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: flex; justify-content:center; align-items:center; }
+.hidden { display: none; }
+.modal-content-full { background: white; padding: 20px; width: 90%; max-width: 500px; border-radius: 10px; }
+.cart-row, .cart-card { margin-bottom: 12px; }
+.cart-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 16px; }
+.cart-card img { width: 100%; border-radius: 8px; }
+.close { cursor:pointer; float:right; }
+.loader { text-align:center; margin:20px; }
